@@ -1,0 +1,131 @@
+/* Google Font */
+body {
+  font-family: "Inter", sans-serif;
+  background: #0f0f0f; /* Deep black */
+  margin: 0;
+  padding: 0;
+  color: #e5e5e5; /* Soft white */
+}
+
+/* NAVBAR */
+.navbar {
+  max-width: 1050px;
+  margin: 20px auto 0 auto;
+  padding: 14px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(20, 20, 20, 0.85); /* Black glass */
+  backdrop-filter: blur(12px);
+  border: 1px solid #1f1f1f;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 255, 100, 0.10); /* subtle green glow */
+  position: sticky;
+  top: 10px;
+  z-index: 200;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #00ff88; /* neon green */
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 22px;
+  margin: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #e5e5e5;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #00ff88;
+  text-shadow: 0 0 6px #00ff88;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 75px 20px 40px;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  color: white;
+}
+
+.tagline {
+  font-size: 1.1rem;
+  color: #b7ffdd; /* soft greenish-white */
+}
+
+/* CARD SECTIONS */
+.card {
+  background: #141414;            /* dark card */
+  border: 1px solid #1f1f1f;
+  margin: 35px auto;
+  padding: 35px 25px;
+  max-width: 850px;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0, 255, 100, 0.05); /* faint green glow */
+}
+
+.card h2 {
+  color: #00ff88;
+  margin-bottom: 18px;
+}
+
+/* SKILLS TAGS */
+.skills-list {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.skills-list span {
+  background: #0c0c0c;
+  border: 1px solid #00ff88;
+  color: #00ff88;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 500;
+  box-shadow: 0 0 10px rgba(0,255,136,0.25);
+}
+
+/* CONTACT */
+.contact-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.contact-list li {
+  margin-bottom: 12px;
+}
+
+.contact-list a {
+  color: #00ff88;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.contact-list a:hover {
+  color: #00ffaa;
+  text-shadow: 0 0 10px #00ff88;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 25px;
+  margin-top: 50px;
+  font-size: 0.9rem;
+  color: #666;
+}
